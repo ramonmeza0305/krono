@@ -1,0 +1,6 @@
+{
+  "name": "Krono — Álbumes y Reels al Ritmo",
+  "description": "Crea álbumes inmersivos, collages dinámicos y reels sincronizados al ritmo de la música para eventos deportivos y redes sociales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
